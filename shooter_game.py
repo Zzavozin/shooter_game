@@ -85,7 +85,7 @@ font.init()
 font_1 = font.SysFont('Arial', 36)
 game_font = font.SysFont('Arial', 50)
 win_text = game_font.render('Вы выиграли!', True, (0, 255, 255))
-lose_text = game_font.render('Вы проиграли!', True, (255, 0, 0))\
+lose_text = game_font.render('Вы ДОЛБАЕБ!', True, (255, 0, 0))\
 
 
 num_fire = False
